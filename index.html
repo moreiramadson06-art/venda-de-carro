@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Velocity Motors | Venda de Carros e Motos de Luxo</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- FontAwesome para ícones -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- Cabeçalho -->
+    <header class="header">
+        <div class="container nav-container">
+            <a href="#" class="logo">Velocity<span>Motors</span></a>
+            <nav class="nav-menu">
+                <a href="#veiculos">Catálogo</a>
+                <a href="#sobre">Sobre</a>
+                <a href="#contato">Contato</a>
+            </nav>
+            <div class="header-actions">
+                <!-- Botão do Carrinho -->
+                <button class="cart-btn" id="cartBtn">
+                    <i class="fas fa-shopping-cart"></i>
+                    <span>Carrinho</span>
+                    <span class="cart-count" id="cartCount">0</span>
+                </button>
+                <a href="https://wa.me/5562999999999?text=Olá!%20Gostaria%20de%20mais%20informações%20sobre%20os%20veículos." target="_blank" class="whatsapp-btn-header">
+                    <i class="fab fa-whatsapp"></i> WhatsApp
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Seção Hero -->
+    <section class="hero">
+        <div class="container hero-content">
+            <h1>Acelere Rumo ao Seu Próximo Veículo</h1>
+            <p>Os melhores carros e motos esportivos do mercado com garantia e procedência.</p>
+            <a href="#veiculos" class="btn-primary">Ver Catálogo</a>
+        </div>
+    </section>
+
+    <!-- Seção de Veículos -->
+    <section id="veiculos" class="container catalog-section">
+        <div class="section-title">
+            <h2>Nossos Veículos</h2>
+            <p>Escolha entre alta performance sobre 4 ou 2 rodas.</p>
+        </div>
+
+        <!-- Filtros -->
+        <div class="filter-buttons">
+            <button class="filter-btn active" data-filter="all">Todos</button>
+            <button class="filter-btn" data-filter="carro">Carros</button>
+            <button class="filter-btn" data-filter="moto">Motos</button>
+        </div>
+
+        <!-- Grade de Produtos -->
+        <div class="product-grid">
+            
+            <!-- Carro 1 -->
+            <div class="product-card" data-category="carro" data-name="BMW M4 Competition" data-price="580000">
+                <div class="card-image">
+                    <img src="https://images.unsplash.com/photo-1617814076367-b759c7d7e738?auto=format&fit=crop&w=800&q=80" alt="BMW M4 Competition">
+                    <span class="badge carro">Carro</span>
+                </div>
+                <div class="card-body">
+                    <h3>BMW M4 Competition</h3>
+                    <p class="specs"><span>Ano:</span> 2023 | <span>KM:</span> 5.000</p>
+                    <div class="price">R$ 580.000</div>
+                    <div class="card-actions">
+                        <button class="btn-buy" onclick="adicionarAoCarrinho('BMW M4 Competition', 580000)">Adicionar ao Carrinho</button>
+                        <a href="https://wa.me/5562999999999?text=Olá!%20Tenho%20interesse%20no%20carro%20BMW%20M4%20Competition." target="_blank" class="btn-whats"><i class="fab fa-whatsapp"></i></a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Carro 2 -->
+            <div class="product-card" data-category="carro" data-name="Porsche 911 Carrera" data-price="890000">
+                <div class="card-image">
+                    <img src="https://images.unsplash.com/photo-1614162692292-7ac56d7f7f1e?auto=format&fit=crop&w=800&q=80" alt="Porsche 911 Carrera">
+                    <span class="badge carro">Carro</span>
+                </div>
+                <div class="card-body">
+                    <h3>Porsche 911 Carrera</h3>
+                    <p class="specs"><span>Ano:</span> 2024 | <span>KM:</span> 1.000</p>
+                    <div class="price">R$ 890.000</div>
+                    <div class="card-actions">
+                        <button class="btn-buy" onclick="adicionarAoCarrinho('Porsche 911 Carrera', 890000)">Adicionar ao Carrinho</button>
+                        <a href="https://wa.me/5562999999999?text=Olá!%20Tenho%20interesse%20no%20carro%20Porsche%20911%20Carrera." target="_blank" class="btn-whats"><i class="fab fa-whatsapp"></i></a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Carro 3 -->
+            <div class="product-card" data-category="carro" data-name="Audi R8 V10 Performance" data-price="1250000">
+                <div class="card-image">
+                    <img src="https://images.unsplash.com/photo-1603584173870-7f23fdae1b7a?auto=format&fit=crop&w=800&q=80" alt="Audi R8 V10">
+                    <span class="badge carro">Carro</span>
+                </div>
+                <div class="card-body">
+                    <h3>Audi R8 V10 Performance</h3>
+                    <p class="specs"><span>Ano:</span> 2022 | <span>KM:</span> 8.500</p>
+                    <div class="price">R$ 1.250.000</div>
+                    <div class="card-actions">
+                        <button class="btn-buy" onclick="adicionarAoCarrinho('Audi R8 V10 Performance', 1250000)">Adicionar ao Carrinho</button>
+                        <a href="https://wa.me/5562999999999?text=Olá!%20Tenho%20interesse%20no%20carro%20Audi%20R8%20V10." target="_blank" class="btn-whats"><i class="fab fa-whatsapp"></i></a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Carro 4 -->
+            <div class="product-card" data-category="carro" data-name="Ford Mustang Shelby GT500" data-price="720000">
+                <div class="card-image">
+                    <img src="https://images.unsplash.com/photo-1584345604476-8ec5e12e42dd?auto=format&fit=crop&w=800&q=80" alt="Ford Mustang Shelby">
+                    <span class="badge carro">Carro</span>
+                </div>
+                <div class="card-body">
+                    <h3>Mustang Shelby GT500</h3>
+                    <p class="specs"><span>Ano:</span> 2021 | <span>KM:</span> 12.000</p>
+                    <div class="price">R$ 720.000</div>
+                    <div class="card-actions">
+                        <button class="btn-buy" onclick="adicionarAoCarrinho('Mustang Shelby GT500', 720000)">Adicionar ao Carrinho</button>
+                        <a href="https://wa.me/5562999999999?text=Olá!%20Tenho%20interesse%20no%20carro%20Mustang%20Shelby." target="_blank" class="btn-whats"><i class="fab fa-whatsapp"></i></a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Carro 5 -->
+            <div class="product-card" data-category="carro" data-name="Ferrari 488 Pista" data-price="3800000">
+                <div class="card-image">
+                    <img src="https://images.unsplash.com/photo-1592198084033-aade902d1aae?auto=format&fit=crop&w=800&q=80" alt="Ferrari 488 Pista">
+                    <span class="badge carro">Carro</span>
+                </div>
+                <div class="card-body">
+                    <h3>Ferrari 488 Pista</h3>
+                    <p class="specs"><span>Ano:</span> 2021 | <span>KM:</span> 2.100</p>
+                    <div class="price">R$ 3.800.000</div>
+                    <div class="card-actions">
+                        <button class="btn-buy" onclick="adicionarAoCarrinho('Ferrari 488 Pista', 3800000)">Adicionar ao Carrinho</button>
+                        <a href="https://wa.me/5562999999999?text=Olá!%20Tenho%20interesse%20na%20Ferrari%20488%20Pista." target="_blank" class="btn-whats"><i class="fab fa-whatsapp"></i></a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Carro 6 -->
+            <div class="product-card" data-category="carro" data-name="Lamborghini Huracán Evo" data-price="3400000">
+                <div class="card-image">
+                    <img src="https://images.unsplash.com/photo-1544829099-b9a0c07fad1a?auto=format&fit=crop&w=800&q=80" alt="Lamborghini Huracán Evo">
+                    <span class="badge carro">Carro</span>
+                </div>
+                <div class="card-body">
+                    <h3>Lamborghini Huracán Evo</h3>
+                    <p class="specs"><span>Ano:</span> 2023 | <span>KM:</span> 3.000</p>
+                    <div class="price">R$ 3.400.000</div>
+                    <div class="card-actions">
+                        <button class="btn-buy" onclick="adicionarAoCarrinho('Lamborghini Huracán Evo', 3400000)">Adicionar ao Carrinho</button>
+                        <a href="https://wa.me/5562999999999?text=Olá!%20Tenho%20interesse%20na%20Lamborghini%20Huracán." target="_blank" class="btn-whats"><i class="fab fa-whatsapp"></i></a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Moto 1 -->
+            <div class="product-card" data-category="moto" data-name="Yamaha YZF-R1" data-price="125000">
+                <div class="card-image">
+                    <img src="https://images.unsplash.com/photo-1568772585407-9361f9bf3a87?auto=format&fit=crop&w=800&q=80" alt="Yamaha YZF-R1">
+                    <span class="badge moto">Moto</span>
+                </div>
+                <div class="card-body">
+                    <h3>Yamaha YZF-R1</h3>
+                    <p class="specs"><span>Ano:</span> 2022 | <span>KM:</span> 3.200</p>
+                    <div class="price">R$ 125.000</div>
+                    <div class="card-actions">
+                        <button class="btn-buy" onclick="adicionarAoCarrinho('Yamaha YZF-R1', 125000)">Adicionar ao Carrinho</button>
+                        <a href="https://wa.me/5562999999999?text=Olá!%20Tenho%20interesse%20na%20moto%20Yamaha%20YZF-R1." target="_blank" class="btn-whats"><i class="fab fa-whatsapp"></i></a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Moto 2 -->
+            <div class="product-card" data-category="moto" data-name="Ducati Panigale V4" data-price="145000">
+                <div class="card-image">
+                    <img src="https://images.unsplash.com/photo-1558981806-ec527fa84c39?auto=format&fit=crop&w=800&q=80" alt="Ducati Panigale V4">
+                    <span class="badge moto">Moto</span>
+                </div>
+                <div class="card-body">
+                    <h3>Ducati Panigale V4</h3>
+                    <p class="specs"><span>Ano:</span> 2023 | <span>KM:</span> 2.500</p>
+                    <div class="price">R$ 145.000</div>
+                    <div class="card-actions">
+                        <button class="btn-buy" onclick="adicionarAoCarrinho('Ducati Panigale V4', 145000)">Adicionar ao Carrinho</button>
+                        <a href="https://wa.me/5562999999999?text=Olá!%20Tenho%20interesse%20na%20moto%20Ducati%20Panigale%20V4." target="_blank" class="btn-whats"><i class="fab fa-whatsapp"></i></a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Moto 3 -->
+            <div class="product-card" data-category="moto" data-name="BMW S1000RR" data-price="135000">
+                <div class="card-image">
+                    <img src="https://images.unsplash.com/photo-1547038577-da8067197b73?auto=format&fit=crop&w=800&q=80" alt="BMW S1000RR">
+                    <span class="badge moto">Moto</span>
+                </div>
+                <div class="card-body">
+                    <h3>BMW S1000RR</h3>
+                    <p class="specs"><span>Ano:</span> 2023 | <span>KM:</span> 4.000</p>
+                    <div class="price">R$ 135.000</div>
+                    <div class="card-actions">
+                        <button class="btn-buy" onclick="adicionarAoCarrinho('BMW S1000RR', 135000)">Adicionar ao Carrinho</button>
+                        <a href="https://wa.me/5562999999999?text=Olá!%20Tenho%20interesse%20na%20moto%20BMW%20S1000RR." target="_blank" class="btn-whats"><i class="fab fa-whatsapp"></i></a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Moto 4 -->
+            <div class="product-card" data-category="moto" data-name="Kawasaki Ninja H2" data-price="210000">
+                <div class="card-image">
+                    <img src="https://images.unsplash.com/photo-1568605117036-5fe5e7bab0b7?auto=format&fit=crop&w=800&q=80" alt="Kawasaki Ninja H2">
+                    <span class="badge moto">Moto</span>
+                </div>
+                <div class="card-body">
+                    <h3>Kawasaki Ninja H2</h3>
+                    <p class="specs"><span>Ano:</span> 2022 | <span>KM:</span> 1.500</p>
+                    <div class="price">R$ 210.000</div>
+                    <div class="card-actions">
+                        <button class="btn-buy" onclick="adicionarAoCarrinho('Kawasaki Ninja H2', 210000)">Adicionar ao Carrinho</button>
+                        <a href="https://wa.me/5562999999999?text=Olá!%20Tenho%20interesse%20na%20moto%20Kawasaki%20Ninja%20H2." target="_blank" class="btn-whats"><i class="fab fa-whatsapp"></i></a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Moto 5 -->
+            <div class="product-card" data-category="moto" data-name="Honda CBR 1000RR-R" data-price="155000">
+                <div class="card-image">
+                    <img src="https://images.unsplash.com/photo-1558981359-219d6364c9c8?auto=format&fit=crop&w=800&q=80" alt="Honda CBR 1000RR-R Fireblade">
+                    <span class="badge moto">Moto</span>
+                </div>
+                <div class="card-body">
+                    <h3>Honda CBR 1000RR-R Fireblade</h3>
+                    <p class="specs"><span>Ano:</span> 2023 | <span>KM:</span> 1.200</p>
+                    <div class="price">R$ 155.000</div>
+                    <div class="card-actions">
+                        <button class="btn-buy" onclick="adicionarAoCarrinho('Honda CBR 1000RR-R', 155000)">Adicionar ao Carrinho</button>
+                        <a href="https://wa.me/5562999999999?text=Olá!%20Tenho%20interesse%20na%20Honda%20CBR%201000RR-R." target="_blank" class="btn-whats"><i class="fab fa-whatsapp"></i></a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Moto 6 -->
+            <div class="product-card" data-category="moto" data-name="Suzuki Hayabusa 1300" data-price="130000">
+                <div class="card-image">
+                    <img src="https://images.unsplash.com/photo-1568772585407-9361f9bf3a87?auto=format&fit=crop&w=800&q=80" alt="Suzuki Hayabusa">
+                    <span class="badge moto">Moto</span>
+                </div>
+                <div class="card-body">
+                    <h3>Suzuki Hayabusa 1300</h3>
+                    <p class="specs"><span>Ano:</span> 2022 | <span>KM:</span> 5.000</p>
+                    <div class="price">R$ 130.000</div>
+                    <div class="card-actions">
+                        <button class="btn-buy" onclick="adicionarAoCarrinho('Suzuki Hayabusa 1300', 130000)">Adicionar ao Carrinho</button>
+                        <a href="https://wa.me/5562999999999?text=Olá!%20Tenho%20interesse%20na%20Suzuki%20Hayabusa." target="_blank" class="btn-whats"><i class="fab fa-whatsapp"></i></a>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Modal / Gaveta do Carrinho de Compras -->
+    <div id="cartModal" class="modal">
+        <div class="modal-content cart-modal-content">
+            <span class="close-modal" id="closeCart">&times;</span>
+            <h2>Seu Carrinho</h2>
+            <div id="cartItemsList" class="cart-items-list">
+                <p class="empty-cart-msg">O carrinho está vazio.</p>
+            </div>
+            <div class="cart-summary">
+                <div class="cart-total">
+                    <span>Total:</span>
+                    <strong id="cartTotalPrice">R$ 0,00</strong>
+                </div>
+                <button class="btn-primary" id="checkoutBtn" style="width: 100%; border: none; cursor: pointer; margin-top: 15px;" onclick="abrirFormularioFinalizacao()">Finalizar Compras</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal de Formulário de Pagamento/Identificação -->
+    <div id="checkoutModal" class="modal">
+        <div class="modal-content">
+            <span class="close-modal" id="closeCheckout">&times;</span>
+            <h2>Finalizar Pedido</h2>
+            <p>Preencha seus dados para concluir a compra dos veículos selecionados:</p>
+            <form id="checkoutForm" onsubmit="enviarPedido(event)">
+                <div class="form-group">
+                    <label for="nome">Nome Completo</label>
+                    <input type="text" id="nome" required placeholder="Seu nome">
+                </div>
+                <div class="form-group">
+                    <label for="telefone">Telefone / WhatsApp</label>
+                    <input type="text" id="telefone" required placeholder="(62) 99999-9999">
+                </div>
+                <button type="submit" class="btn-primary" style="width: 100%; border: none; cursor: pointer;">Confirmar e Enviar Pedido</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- Rodapé -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2026 Velocity Motors. Todos os direitos reservados.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
